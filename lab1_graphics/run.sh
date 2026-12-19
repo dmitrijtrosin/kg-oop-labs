@@ -1,0 +1,3 @@
+#!/bin/sh
+cd "$(dirname "$0")"
+mkdir -p out && javac -encoding UTF-8 -d out src/lab1/*.java && java -cp out lab1.Main
